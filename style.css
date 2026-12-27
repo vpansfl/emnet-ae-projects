@@ -49,6 +49,7 @@ figure img{border:1px solid var(--l);width:100%}figcaption{font-size:16px;color:
 .flow li{background:var(--g);padding:20px 16px 20px 38px;font-weight:700;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,18px 50%);margin-right:-10px}
 .flow li:first-child{padding-left:24px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%)}.flow li:last-child{background:var(--b);color:#fff;margin-right:0}
 .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}.shots figure:first-child{grid-column:1/3}
+.forms{display:grid;gap:28px;margin-top:72px}
 footer{background:var(--k);color:#fff;padding:48px 0}footer p{font-size:20px}footer span{font-size:16px;color:#c9ced6}
 @media(max-width:800px){
  body{font-size:17px}.wrap{padding:0 20px}.top{padding:0 20px}.top nav{gap:16px;font-size:15px}
